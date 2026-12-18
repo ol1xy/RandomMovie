@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Случайный фильм</string>
+    <string name="btn_next">Следующий фильм</string>
+    <string name="btn_reset">Сброс</string>
+    <string name="initial_hint">Нажмите кнопку чтобы подобрать фильм</string>
+    <string name="no_more_movies">Фильмов не осталось!</string>
+
+    <string-array name="movies">
+        <item>Бойцовский клуб</item>
+        <item>Интерстеллар</item>
+        <item>Матрица</item>
+        <item>Большой куш</item>
+        <item>Гарри Поттер</item>
+        <item>Остров проклятых</item>
+    </string-array>
+</resources>
